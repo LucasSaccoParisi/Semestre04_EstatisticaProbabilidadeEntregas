@@ -4,4 +4,4 @@ Recomendo instalar as livrarias antes de executar o código para evitar erros.
 
 # Small Heads-Up (English)
 This repo only includes the code itself, not the libraries used.
-I recommend the installation of the libs before any attempts of running the code to avoid any errors.
+I recommend the installation of the libs before any attempts of running the code to avoid errors.
